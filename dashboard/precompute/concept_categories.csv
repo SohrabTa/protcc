@@ -1,7 +1,350 @@
 concept,field,family,role,source,note
+Domain_(+)RNA virus helicase ATP-binding,Domain,,,unassigned,no call made
+Domain_(+)RNA virus helicase C-terminal,Domain,,,unassigned,no call made
+Domain_4Fe-4S Mo/W bis-MGD-type,Domain,,,unassigned,no call made
+Domain_4Fe-4S ferredoxin-type,Domain,,,unassigned,no call made
+Domain_5'-3' exonuclease,Domain,,,unassigned,no call made
+Domain_ABC transmembrane type-1 1,Domain,,,unassigned,no call made
+Domain_ABC transmembrane type-1 2,Domain,,,unassigned,no call made
+Domain_ABC transmembrane type-2,Domain,,,unassigned,no call made
+Domain_ACT 1,Domain,,,unassigned,no call made
+Domain_ACT 2,Domain,,,unassigned,no call made
+Domain_ADF-H,Domain,,,unassigned,no call made
+Domain_AGC-kinase C-terminal,Domain,,,unassigned,no call made
+Domain_ATP-cone,Domain,,,unassigned,no call made
+Domain_ATP-dependent vitamin kinase,Domain,,,unassigned,no call made
+Domain_ATP-grasp 1,Domain,,,unassigned,no call made
+Domain_ATP-grasp 2,Domain,,,unassigned,no call made
+Domain_Acylphosphatase-like,Domain,,,unassigned,no call made
+Domain_Alpha-carbonic anhydrase,Domain,,,unassigned,no call made
+Domain_Alphavirus-like MT,Domain,,,unassigned,no call made
+Domain_ApaG,Domain,,,unassigned,no call made
+Domain_Arf-GAP,Domain,,,unassigned,no call made
+Domain_Autotransporter,Domain,,,unassigned,no call made
+Domain_B12-binding,Domain,,,unassigned,no call made
+Domain_B5,Domain,,,unassigned,no call made
+Domain_BACK,Domain,,,unassigned,no call made
+Domain_BAR,Domain,,,unassigned,no call made
+Domain_BRCT,Domain,,,unassigned,no call made
+Domain_Beta/gamma crystallin 'Greek key' 1,Domain,,,unassigned,no call made
+Domain_Beta/gamma crystallin 'Greek key' 2,Domain,,,unassigned,no call made
+Domain_Beta/gamma crystallin 'Greek key' 3,Domain,,,unassigned,no call made
+Domain_Beta/gamma crystallin 'Greek key' 4,Domain,,,unassigned,no call made
+Domain_Bromo,Domain,,,unassigned,no call made
+Domain_C2,Domain,,,unassigned,no call made
+Domain_C2 1,Domain,,,unassigned,no call made
+Domain_C2 2,Domain,,,unassigned,no call made
+Domain_CARD,Domain,,,unassigned,no call made
+Domain_CBM1,Domain,,,unassigned,no call made
+Domain_CMP/dCMP-type deaminase 1,Domain,,,unassigned,no call made
+Domain_CMP/dCMP-type deaminase 2,Domain,,,unassigned,no call made
+Domain_CRAL-TRIO,Domain,,,unassigned,no call made
+Domain_CRIB,Domain,,,unassigned,no call made
+Domain_CS,Domain,,,unassigned,no call made
+Domain_CSD,Domain,,,unassigned,no call made
+Domain_CTCK,Domain,,,unassigned,no call made
+Domain_CUB 1,Domain,,,unassigned,no call made
+Domain_CUB 2,Domain,,,unassigned,no call made
+Domain_Cadherin 1,Domain,,,unassigned,no call made
+Domain_Cadherin 2,Domain,,,unassigned,no call made
+Domain_Cadherin 3,Domain,,,unassigned,no call made
+Domain_Cadherin 4,Domain,,,unassigned,no call made
+Domain_Cadherin 5,Domain,,,unassigned,no call made
+Domain_Cadherin 6,Domain,,,unassigned,no call made
+Domain_Calponin-homology (CH),Domain,,,unassigned,no call made
+Domain_Calponin-homology (CH) 1,Domain,,,unassigned,no call made
+Domain_Calponin-homology (CH) 2,Domain,,,unassigned,no call made
+Domain_Carrier 1,Domain,,,unassigned,no call made
+Domain_Carrier 2,Domain,,,unassigned,no call made
+Domain_Carrier 3,Domain,,,unassigned,no call made
+Domain_Clp R,Domain,,,unassigned,no call made
+Domain_Core-binding (CB),Domain,,,unassigned,no call made
+Domain_Cupin type-1,Domain,,,unassigned,no call made
+Domain_Cyclin N-terminal,Domain,,,unassigned,no call made
+Domain_DAGKc,Domain,,,unassigned,no call made
+Domain_DH,Domain,,,unassigned,no call made
+Domain_Death,Domain,,,unassigned,no call made
+Domain_Dynamin-type G,Domain,,,unassigned,no call made
+Domain_EF-hand,Domain,,,unassigned,no call made
+Domain_EGF-like 3,Domain,,,unassigned,no call made
+Domain_EGF-like 4,Domain,,,unassigned,no call made
+Domain_EGF-like 5,Domain,,,unassigned,no call made
+Domain_EGF-like 6,Domain,,,unassigned,no call made
+Domain_EGF-like 7,Domain,,,unassigned,no call made
+Domain_EGF-like 8,Domain,,,unassigned,no call made
+Domain_EGF-like 9,Domain,,,unassigned,no call made
+Domain_EamA,Domain,,,unassigned,no call made
+Domain_EamA 1,Domain,,,unassigned,no call made
+Domain_EamA 2,Domain,,,unassigned,no call made
+Domain_EngB-type G,Domain,,,unassigned,no call made
+Domain_Expansin-like CBD,Domain,,,unassigned,no call made
+Domain_F-BAR,Domain,,,unassigned,no call made
+Domain_FDX-ACB,Domain,,,unassigned,no call made
+Domain_FERM,Domain,,,unassigned,no call made
+Domain_FH2,Domain,,,unassigned,no call made
+Domain_FHA,Domain,,,unassigned,no call made
+Domain_FZ,Domain,,,unassigned,no call made
+Domain_Fatty acid hydroxylase,Domain,,,unassigned,no call made
+Domain_Ferric oxidoreductase,Domain,,,unassigned,no call made
+Domain_Fibrinogen C-terminal,Domain,,,unassigned,no call made
+Domain_Fibronectin type-III,Domain,,,unassigned,no call made
+Domain_Fibronectin type-III 1,Domain,,,unassigned,no call made
+Domain_Fibronectin type-III 2,Domain,,,unassigned,no call made
+Domain_Fibronectin type-III 3,Domain,,,unassigned,no call made
+Domain_Fibronectin type-III 4,Domain,,,unassigned,no call made
+Domain_Fibronectin type-III 5,Domain,,,unassigned,no call made
+Domain_Fibronectin type-III 6,Domain,,,unassigned,no call made
+Domain_FtsK,Domain,,,unassigned,no call made
+Domain_G-patch,Domain,,,unassigned,no call made
+Domain_GAF,Domain,,,unassigned,no call made
+Domain_GAIN-B,Domain,,,unassigned,no call made
+Domain_GATase cobBQ-type,Domain,,,unassigned,no call made
+Domain_GB1/RHD3-type G,Domain,,,unassigned,no call made
+Domain_GIY-YIG,Domain,,,unassigned,no call made
+Domain_GMPS ATP-PPase,Domain,,,unassigned,no call made
+Domain_GOLD,Domain,,,unassigned,no call made
+Domain_Glutamine amidotransferase type-2,Domain,,,unassigned,no call made
+Domain_Glutaredoxin,Domain,,,unassigned,no call made
+Domain_Guanylate cyclase,Domain,,,unassigned,no call made
+Domain_Guanylate kinase-like,Domain,,,unassigned,no call made
+Domain_HAMP,Domain,,,unassigned,no call made
+Domain_HECT,Domain,,,unassigned,no call made
+Domain_HMA,Domain,,,unassigned,no call made
+Domain_HTH NtrC-type,Domain,,,unassigned,no call made
+Domain_HTH araC/xylS-type,Domain,,,unassigned,no call made
+Domain_HTH cro/C1-type,Domain,,,unassigned,no call made
+Domain_HTH gntR-type,Domain,,,unassigned,no call made
+Domain_HTH lacI-type,Domain,,,unassigned,no call made
+Domain_HTH luxR-type,Domain,,,unassigned,no call made
+Domain_HTH lysR-type,Domain,,,unassigned,no call made
+Domain_HTH marR-type,Domain,,,unassigned,no call made
+Domain_HTH myb-type,Domain,,,unassigned,no call made
+Domain_HTH tetR-type,Domain,,,unassigned,no call made
+Domain_IQ,Domain,,,unassigned,no call made
+Domain_IQ 1,Domain,,,unassigned,no call made
+Domain_IQ 2,Domain,,,unassigned,no call made
+Domain_IQ 3,Domain,,,unassigned,no call made
+Domain_Ig-like 1,Domain,,,unassigned,no call made
+Domain_Ig-like 2,Domain,,,unassigned,no call made
+Domain_Ig-like C2-type 3,Domain,,,unassigned,no call made
+Domain_Ig-like C2-type 4,Domain,,,unassigned,no call made
+Domain_Ig-like C2-type 5,Domain,,,unassigned,no call made
+Domain_Ig-like C2-type 6,Domain,,,unassigned,no call made
+Domain_Integrase catalytic,Domain,,,unassigned,no call made
+Domain_JmjC,Domain,,,unassigned,no call made
+Domain_KH 1,Domain,,,unassigned,no call made
+Domain_KH 2,Domain,,,unassigned,no call made
+Domain_Ketosynthase family 3 (KS3),Domain,,,unassigned,no call made
+Domain_Kinesin motor,Domain,,,unassigned,no call made
+Domain_LDL-receptor class A 1,Domain,,,unassigned,no call made
+Domain_LDL-receptor class A 2,Domain,,,unassigned,no call made
+Domain_LIM zinc-binding 3,Domain,,,unassigned,no call made
+Domain_LRRNT,Domain,,,unassigned,no call made
+Domain_Laminin G-like,Domain,,,unassigned,no call made
+Domain_Laminin G-like 1,Domain,,,unassigned,no call made
+Domain_Laminin G-like 2,Domain,,,unassigned,no call made
+Domain_Lon N-terminal,Domain,,,unassigned,no call made
+Domain_Lon proteolytic,Domain,,,unassigned,no call made
+Domain_LysM,Domain,,,unassigned,no call made
+Domain_MATH,Domain,,,unassigned,no call made
+Domain_MCM C-terminal AAA(+) ATPase,Domain,,,unassigned,no call made
+Domain_MIF4G,Domain,,,unassigned,no call made
+Domain_Macro,Domain,,,unassigned,no call made
+Domain_Myb-like,Domain,,,unassigned,no call made
+Domain_Myosin N-terminal SH3-like,Domain,,,unassigned,no call made
+Domain_Myosin motor,Domain,,,unassigned,no call made
+Domain_N-terminal Ras-GEF,Domain,,,unassigned,no call made
+Domain_NAC,Domain,,,unassigned,no call made
+Domain_NAC-A/B,Domain,,,unassigned,no call made
+Domain_NB-ARC,Domain,,,unassigned,no call made
+Domain_NTR,Domain,,,unassigned,no call made
+Domain_NodB homology,Domain,,,unassigned,no call made
+Domain_PA,Domain,,,unassigned,no call made
+Domain_PAC,Domain,,,unassigned,no call made
+Domain_PAS,Domain,,,unassigned,no call made
+Domain_PAS 1,Domain,,,unassigned,no call made
+Domain_PAS 2,Domain,,,unassigned,no call made
+Domain_PAZ,Domain,,,unassigned,no call made
+Domain_PB1,Domain,,,unassigned,no call made
+Domain_PDEase,Domain,,,unassigned,no call made
+Domain_PDZ 1,Domain,,,unassigned,no call made
+Domain_PDZ 2,Domain,,,unassigned,no call made
+Domain_PH 1,Domain,,,unassigned,no call made
+Domain_PH 2,Domain,,,unassigned,no call made
+Domain_PI3K/PI4K catalytic,Domain,,,unassigned,no call made
+Domain_PID,Domain,,,unassigned,no call made
+Domain_PINc,Domain,,,unassigned,no call made
+Domain_PKS/mFAS DH,Domain,,,unassigned,no call made
+Domain_PLAT,Domain,,,unassigned,no call made
+Domain_PLD phosphodiesterase 1,Domain,,,unassigned,no call made
+Domain_PLD phosphodiesterase 2,Domain,,,unassigned,no call made
+Domain_PNPLA,Domain,,,unassigned,no call made
+Domain_POTRA,Domain,,,unassigned,no call made
+Domain_POU-specific,Domain,,,unassigned,no call made
+Domain_PRC barrel,Domain,,,unassigned,no call made
+Domain_Peptidase A2,Domain,,,unassigned,no call made
+Domain_Peptidase C3,Domain,,,unassigned,no call made
+Domain_Peptidase M14,Domain,,,unassigned,no call made
+Domain_Phosphagen kinase C-terminal,Domain,,,unassigned,no call made
+Domain_Plastocyanin-like,Domain,,,unassigned,no call made
+Domain_Plastocyanin-like 1,Domain,,,unassigned,no call made
+Domain_Plastocyanin-like 2,Domain,,,unassigned,no call made
+Domain_Plastocyanin-like 3,Domain,,,unassigned,no call made
+Domain_Post-SET,Domain,,,unassigned,no call made
+Domain_PpiC,Domain,,,unassigned,no call made
+Domain_RCK C-terminal 1,Domain,,,unassigned,no call made
+Domain_RCK C-terminal 2,Domain,,,unassigned,no call made
+Domain_RGS,Domain,,,unassigned,no call made
+Domain_RNB,Domain,,,unassigned,no call made
+Domain_RRM 4,Domain,,,unassigned,no call made
+Domain_Rab-GAP TBC,Domain,,,unassigned,no call made
+Domain_Ras-GEF,Domain,,,unassigned,no call made
+Domain_Ras-associating,Domain,,,unassigned,no call made
+Domain_RdRp catalytic,Domain,,,unassigned,no call made
+Domain_Reverse transcriptase,Domain,,,unassigned,no call made
+Domain_Rho-GAP,Domain,,,unassigned,no call made
+Domain_Ricin B-type lectin,Domain,,,unassigned,no call made
+Domain_S1 motif,Domain,,,unassigned,no call made
+Domain_S1-like,Domain,,,unassigned,no call made
+Domain_SAM,Domain,,,unassigned,no call made
+Domain_SAM-dependent MTase C5-type,Domain,,,unassigned,no call made
+Domain_SANT,Domain,,,unassigned,no call made
+Domain_SAP,Domain,,,unassigned,no call made
+Domain_SCAN box,Domain,,,unassigned,no call made
+Domain_SF3 helicase,Domain,,,unassigned,no call made
+Domain_SH3 1,Domain,,,unassigned,no call made
+Domain_SH3 2,Domain,,,unassigned,no call made
+Domain_SIS 1,Domain,,,unassigned,no call made
+Domain_SIS 2,Domain,,,unassigned,no call made
+Domain_SOCS box,Domain,,,unassigned,no call made
+Domain_SSB,Domain,,,unassigned,no call made
+Domain_START,Domain,,,unassigned,no call made
+Domain_STAS,Domain,,,unassigned,no call made
+Domain_Sema,Domain,,,unassigned,no call made
+Domain_ShKT,Domain,,,unassigned,no call made
+Domain_Sigma-54 factor interaction,Domain,,,unassigned,no call made
+Domain_Smr,Domain,,,unassigned,no call made
+Domain_SprT-like,Domain,,,unassigned,no call made
+Domain_Sushi 1,Domain,,,unassigned,no call made
+Domain_Sushi 2,Domain,,,unassigned,no call made
+Domain_Sushi 3,Domain,,,unassigned,no call made
+Domain_TBDR beta-barrel,Domain,,,unassigned,no call made
+Domain_TBDR plug,Domain,,,unassigned,no call made
+Domain_TGS,Domain,,,unassigned,no call made
+Domain_TIR,Domain,,,unassigned,no call made
+Domain_TSP type-1,Domain,,,unassigned,no call made
+Domain_TSP type-1 1,Domain,,,unassigned,no call made
+Domain_TSP type-1 2,Domain,,,unassigned,no call made
+Domain_TSP type-1 3,Domain,,,unassigned,no call made
+Domain_Topo IA-type catalytic,Domain,,,unassigned,no call made
+Domain_Topo IIA-type catalytic,Domain,,,unassigned,no call made
+Domain_Toprim,Domain,,,unassigned,no call made
+Domain_Tyr recombinase,Domain,,,unassigned,no call made
+Domain_U-box,Domain,,,unassigned,no call made
+Domain_UPAR/Ly6,Domain,,,unassigned,no call made
+Domain_USP,Domain,,,unassigned,no call made
+Domain_UVR,Domain,,,unassigned,no call made
+Domain_Ubiquitin-like 1,Domain,,,unassigned,no call made
+Domain_Ubiquitin-like 2,Domain,,,unassigned,no call made
+Domain_Urease,Domain,,,unassigned,no call made
+Domain_UvrD-like helicase ATP-binding,Domain,,,unassigned,no call made
+Domain_UvrD-like helicase C-terminal,Domain,,,unassigned,no call made
+Domain_VWFA,Domain,,,unassigned,no call made
+Domain_WAP,Domain,,,unassigned,no call made
+Domain_WH2,Domain,,,unassigned,no call made
+Domain_WW,Domain,,,unassigned,no call made
+Domain_WW 1,Domain,,,unassigned,no call made
+Domain_WW 2,Domain,,,unassigned,no call made
+Domain_YcgL,Domain,,,unassigned,no call made
+Domain_YjeF N-terminal,Domain,,,unassigned,no call made
+Domain_tRNA-binding,Domain,,,unassigned,no call made
+Motif_Beta-hairpin,Motif,,,unassigned,no call made
+Motif_Cysteine switch,Motif,,,unassigned,no call made
+Motif_DDXXD motif,Motif,,,unassigned,no call made
+Motif_DEAH box,Motif,,,unassigned,no call made
+Motif_DGA/G,Motif,,,unassigned,no call made
+Motif_Di-lysine motif,Motif,,,unassigned,no call made
+Motif_Endocytosis signal,Motif,,,unassigned,no call made
+Motif_GXGXXG,Motif,,,unassigned,no call made
+Motif_GXSXG,Motif,,,unassigned,no call made
+Motif_Interaction with polymerase core subunit RpoC,Motif,,,unassigned,no call made
+Motif_JAMM motif,Motif,,,unassigned,no call made
+Motif_LPXTG sorting signal,Motif,,,unassigned,no call made
+Motif_Nuclear localization signal 2,Motif,,,unassigned,no call made
+Motif_Nuclear localization signal 2 (NLS2),Motif,,,unassigned,no call made
+Motif_PPXY motif,Motif,,,unassigned,no call made
+Motif_PRPP-binding,Motif,,,unassigned,no call made
+Motif_PTAP/PSAP motif,Motif,,,unassigned,no call made
+Motif_SH3-binding,Motif,,,unassigned,no call made
+Motif_Secondary area of contact,Motif,,,unassigned,no call made
+Motif_Twin CX3C motif,Motif,,,unassigned,no call made
+Motif_WSXWS motif,Motif,,,unassigned,no call made
+Motif_Walker A,Motif,,,unassigned,no call made
+Motif_Walker B,Motif,,,unassigned,no call made
+Region_Acidic,Region,,,unassigned,no call made
+Region_Actin-binding,Region,,,unassigned,no call made
+Region_Activation loop,Region,,,unassigned,no call made
+Region_Adenylation 1,Region,,,unassigned,no call made
+Region_Adenylation 2,Region,,,unassigned,no call made
+Region_Adenylyl removase,Region,,,unassigned,no call made
+Region_Adenylyl transferase,Region,,,unassigned,no call made
+Region_Allosteric domain,Region,,,unassigned,no call made
+Region_Alpha,Region,,,unassigned,no call made
+Region_Aspartate,Region,,,unassigned,no call made
+Region_Autoinhibitory domain,Region,,,unassigned,no call made
+Region_Beta,Region,,,unassigned,no call made
+Region_C-terminal hotdog fold,Region,,,unassigned,no call made
+Region_Calmodulin-binding,Region,,,unassigned,no call made
+Region_Carbamoyl phosphate synthetic domain,Region,,,unassigned,no call made
+Region_Carboxyphosphate synthetic domain,Region,,,unassigned,no call made
+Region_Catalytic loop,Region,,,unassigned,no call made
+Region_Condensation 1,Region,,,unassigned,no call made
+Region_Condensation 2,Region,,,unassigned,no call made
+Region_Dehydratase (DH) domain,Region,,,unassigned,no call made
+Region_Dimerization,Region,,,unassigned,no call made
+Region_Domain I,Region,,,unassigned,no call made
+Region_Domain III,Region,,,unassigned,no call made
+Region_FAD-dependent cmnm(5)s(2)U34 oxidoreductase,Region,,,unassigned,no call made
+Region_Fusion peptide,Region,,,unassigned,no call made
+Region_G-loop,Region,,,unassigned,no call made
+Region_GPS,Region,,,unassigned,no call made
+Region_Helix-loop-helix motif,Region,,,unassigned,no call made
+Region_Heparin-binding,Region,,,unassigned,no call made
+Region_Homodimerization,Region,,,unassigned,no call made
+Region_Homomultimerization,Region,,,unassigned,no call made
+Region_Hypervariable stalk region,Region,,,unassigned,no call made
+Region_Immunosuppression,Region,,,unassigned,no call made
+Region_Involved in Mg(2+) ion dislocation from EF-Tu,Region,,,unassigned,no call made
+Region_Involved in apical transport and lipid raft association,Region,,,unassigned,no call made
+Region_Ketoreductase (KR) domain,Region,,,unassigned,no call made
+Region_Malonyl-CoA:ACP transacylase (MAT) domain,Region,,,unassigned,no call made
+Region_Modulating,Region,,,unassigned,no call made
+Region_Multimerization,Region,,,unassigned,no call made
+Region_N-terminal acylcarrier protein transacylase domain (SAT),Region,,,unassigned,no call made
+Region_N-terminal hotdog fold,Region,,,unassigned,no call made
+Region_NBD1,Region,,,unassigned,no call made
+Region_NBD2,Region,,,unassigned,no call made
+Region_Oligomerization domain,Region,,,unassigned,no call made
+Region_Product template (PT) domain,Region,,,unassigned,no call made
+Region_RNA-binding,Region,,,unassigned,no call made
+Region_Regulatory domain,Region,,,unassigned,no call made
+Region_Repeat 1,Region,,,unassigned,no call made
+Region_Repeat 2,Region,,,unassigned,no call made
+Region_Required for nuclear localization,Region,,,unassigned,no call made
+Region_Sigma-70 factor domain-2,Region,,,unassigned,no call made
+Region_Sigma-70 factor domain-4,Region,,,unassigned,no call made
+Region_Spacer,Region,,,unassigned,no call made
+Region_Thiamine pyrophosphate binding,Region,,,unassigned,no call made
+Region_Thioesterase (TE) domain,Region,,,unassigned,no call made
+Region_Transactivation,Region,,,unassigned,no call made
+Region_Transactivation domain,Region,,,unassigned,no call made
+Region_Triple-helical region,Region,,,unassigned,no call made
+Region_Type E motif,Region,,,unassigned,no call made
+Region_Type E(+) motif,Region,,,unassigned,no call made
+Region_V3,Region,,,unassigned,no call made
+Region_tRNA (mnm(5)s(2)U34)-methyltransferase,Region,,,unassigned,no call made
 Motif_Effector region,Motif,ATPase/GTPase/signaling,binding,hand,
 Motif_Q motif,Motif,ATPase/GTPase/signaling,binding,inherited,
-Region_Involved in allosteric activation by GTP,Region,ATPase/GTPase/signaling,binding,hand,
 Domain_ABC transporter,Domain,ATPase/GTPase/signaling,catalytic,hand,
 Domain_ABC transporter 1,Domain,ATPase/GTPase/signaling,catalytic,hand,
 Domain_ABC transporter 2,Domain,ATPase/GTPase/signaling,catalytic,hand,
@@ -13,7 +356,6 @@ Domain_Helicase C-terminal,Domain,ATPase/GTPase/signaling,catalytic,inherited,
 Domain_OBG-type G,Domain,ATPase/GTPase/signaling,catalytic,hand,
 Domain_Obg,Domain,ATPase/GTPase/signaling,catalytic,hand,
 Domain_Response regulatory,Domain,ATPase/GTPase/signaling,catalytic,inherited,
-Domain_TrmE-type G,Domain,ATPase/GTPase/signaling,catalytic,hand,
 Domain_tr-type G,Domain,ATPase/GTPase/signaling,catalytic,hand,
 Motif_DEAD box,Motif,ATPase/GTPase/signaling,catalytic,hand,
 Motif_Switch 1,Motif,ATPase/GTPase/signaling,catalytic,hand,
@@ -29,8 +371,6 @@ Region_G4,Region,ATPase/GTPase/signaling,catalytic,hand,
 Region_G4 motif,Region,ATPase/GTPase/signaling,catalytic,hand,
 Region_G5,Region,ATPase/GTPase/signaling,catalytic,hand,
 Region_G5 motif,Region,ATPase/GTPase/signaling,catalytic,hand,
-Region_Large ATPase domain (RuvB-L),Region,ATPase/GTPase/signaling,catalytic,hand,
-Region_Small ATPAse domain (RuvB-S),Region,ATPase/GTPase/signaling,catalytic,hand,
 Region_Switch-I,Region,ATPase/GTPase/signaling,catalytic,hand,
 Region_Switch-II,Region,ATPase/GTPase/signaling,catalytic,hand,
 Domain_OCT,Domain,ATPase/GTPase/signaling,structural,hand,"PRU01229: the Obg C-terminal domain, a novel fold with a role in regulating the nucleotide-binding state"
@@ -43,12 +383,9 @@ Compositional bias_Low complexity,Compositional bias,Disordered/low-complexity,d
 Compositional bias_Polar residues,Compositional bias,Disordered/low-complexity,disorder,rule,
 Compositional bias_Pro residues,Compositional bias,Disordered/low-complexity,disorder,rule,
 Motif_9aaTAD,Motif,Disordered/low-complexity,disorder,hand,
-Region_Connecting peptide,Region,Disordered/low-complexity,disorder,hand,
 Region_Disordered,Region,Disordered/low-complexity,disorder,inherited,
 Region_Flexible linker,Region,Disordered/low-complexity,disorder,hand,
-Region_Flexible loop,Region,Disordered/low-complexity,disorder,hand,
 Region_Linker,Region,Disordered/low-complexity,disorder,hand,
-Region_Linker 1,Region,Disordered/low-complexity,disorder,hand,
 Region_Linker 12,Region,Disordered/low-complexity,disorder,hand,
 Domain_ACT,Domain,Interaction module,binding,hand,
 Domain_B30.2/SPRY,Domain,Interaction module,binding,inherited,
@@ -118,7 +455,6 @@ Region_Ribokinase,Region,Kinase/phosphatase,catalytic,inherited,
 Domain_2Fe-2S ferredoxin-type,Domain,Nucleic-acid/metal binding,binding,hand,
 Domain_4Fe-4S ferredoxin-type 1,Domain,Nucleic-acid/metal binding,binding,hand,
 Domain_4Fe-4S ferredoxin-type 2,Domain,Nucleic-acid/metal binding,binding,hand,
-Domain_ClpX-type ZB,Domain,Nucleic-acid/metal binding,binding,hand,
 Domain_DRBM,Domain,Nucleic-acid/metal binding,binding,hand,
 Domain_EF-hand 1,Domain,Nucleic-acid/metal binding,binding,hand,
 Domain_EF-hand 2,Domain,Nucleic-acid/metal binding,binding,hand,
@@ -153,12 +489,20 @@ Region_Fe-S binding site B,Region,Nucleic-acid/metal binding,binding,hand,
 Region_Interaction with DNA,Region,Nucleic-acid/metal binding,binding,hand,
 Region_Interaction with RNA,Region,Nucleic-acid/metal binding,binding,hand,
 Region_Interaction with substrate tRNA,Region,Nucleic-acid/metal binding,binding,hand,
-Region_Interaction with tRNA,Region,Nucleic-acid/metal binding,binding,hand,
 Region_Interaction with target base in tRNA,Region,Nucleic-acid/metal binding,binding,hand,
-Region_RNA binding,Region,Nucleic-acid/metal binding,binding,hand,
 Zinc finger_B box-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_C2H2-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_C2H2-type 1,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_C2H2-type 10,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_C2H2-type 11,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_C2H2-type 12,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_C2H2-type 13,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_C2H2-type 14,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_C2H2-type 15,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_C2H2-type 16,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_C2H2-type 17,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_C2H2-type 18,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_C2H2-type 19,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_C2H2-type 2,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_C2H2-type 3,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_C2H2-type 4,Zinc finger,Nucleic-acid/metal binding,binding,rule,
@@ -167,29 +511,59 @@ Zinc finger_C2H2-type 6,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_C2H2-type 7,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_C2H2-type 8,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_C2H2-type 9,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_C3H1-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_C3H1-type 1,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_C3H1-type 2,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_C3H1-type 3,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_C4-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_CCHC-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_CCHC-type 1,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_CCHC-type 2,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_CR-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_FPG-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_FYVE-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_GATA-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_MYND-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_Matrin-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_NR C4-type,Zinc finger,Nucleic-acid/metal binding,binding,inherited,
 Zinc finger_PHD-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_PHD-type 1,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_PHD-type 2,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_Phorbol-ester/DAG-type,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_Phorbol-ester/DAG-type 1,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_Phorbol-ester/DAG-type 2,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_RING-type,Zinc finger,Nucleic-acid/metal binding,binding,inherited,
+Zinc finger_RING-type 1,Zinc finger,Nucleic-acid/metal binding,binding,rule,
+Zinc finger_RING-type 2,Zinc finger,Nucleic-acid/metal binding,binding,rule,
 Zinc finger_any,Zinc finger,Nucleic-acid/metal binding,binding,inherited,
-Motif_Meso-diaminopimelate recognition motif,Motif,Other enzyme,binding,hand,
+Active site_4-aspartylphosphate intermediate,Active site,Other enzyme,catalytic,rule,
 Active site_Acyl-ester intermediate,Active site,Other enzyme,catalytic,rule,
 Active site_Acyl-thioester intermediate,Active site,Other enzyme,catalytic,rule,
+Active site_Amidino-cysteine intermediate,Active site,Other enzyme,catalytic,rule,
 Active site_Charge relay,Active site,Other enzyme,catalytic,rule,
 Active site_Charge relay system,Active site,Other enzyme,catalytic,rule,
 Active site_Cysteine persulfide intermediate,Active site,Other enzyme,catalytic,rule,
+Active site_Cysteine radical intermediate,Active site,Other enzyme,catalytic,rule,
 Active site_Cysteine sulfenic acid (-SOH) intermediate,Active site,Other enzyme,catalytic,rule,
 Active site_Electrophile,Active site,Other enzyme,catalytic,rule,
+Active site_For 3CL-PRO activity,Active site,Other enzyme,catalytic,rule,
+Active site_For ADP-ribosylhydrolase activity,Active site,Other enzyme,catalytic,rule,
+Active site_For Fru-6P isomerization activity,Active site,Other enzyme,catalytic,rule,
+Active site_For GATase activity,Active site,Other enzyme,catalytic,rule,
+Active site_For PL1-PRO activity,Active site,Other enzyme,catalytic,rule,
+Active site_For acyl/malonyl transferase activity,Active site,Other enzyme,catalytic,rule,
 Active site_For autocatalytic cleavage activity,Active site,Other enzyme,catalytic,rule,
 Active site_For beta-ketoacyl synthase activity,Active site,Other enzyme,catalytic,rule,
-Active site_For ring-opening step,Active site,Other enzyme,catalytic,rule,
+Active site_For mRNA (guanine-N(7)-)-methyltransferase and mRNA (nucleoside-2'-O-)-methyltransferase,Active site,Other enzyme,catalytic,rule,
+Active site_For nuclear inclusion protein A activity,Active site,Other enzyme,catalytic,rule,
+Active site_For protease 3C activity,Active site,Other enzyme,catalytic,rule,
+Active site_For protease activity,Active site,Other enzyme,catalytic,rule,
 Active site_Glycyl thioester intermediate,Active site,Other enzyme,catalytic,rule,
 Active site_Lowers pKa of active site Tyr,Active site,Other enzyme,catalytic,rule,
+Active site_N6-AMP-lysine intermediate,Active site,Other enzyme,catalytic,rule,
 Active site_Nucleophile,Active site,Other enzyme,catalytic,rule,
+Active site_O-(3'-phospho-DNA)-tyrosine intermediate,Active site,Other enzyme,catalytic,rule,
+Active site_O-(5'-phospho-DNA)-tyrosine intermediate,Active site,Other enzyme,catalytic,rule,
 Active site_Phosphocysteine intermediate,Active site,Other enzyme,catalytic,rule,
 Active site_Phosphoserine intermediate,Active site,Other enzyme,catalytic,rule,
 Active site_Pros-phosphohistidine intermediate,Active site,Other enzyme,catalytic,rule,
@@ -200,7 +574,6 @@ Active site_S-methylcysteine intermediate,Active site,Other enzyme,catalytic,rul
 Active site_S-palmitoyl cysteine intermediate,Active site,Other enzyme,catalytic,rule,
 Active site_Schiff-base intermediate with D-ribose 5-phosphate,Active site,Other enzyme,catalytic,rule,
 Active site_Schiff-base intermediate with DNA,Active site,Other enzyme,catalytic,rule,
-Active site_Schiff-base intermediate with DXP,Active site,Other enzyme,catalytic,rule,
 Active site_Schiff-base intermediate with acetaldehyde,Active site,Other enzyme,catalytic,rule,
 Active site_Schiff-base intermediate with substrate,Active site,Other enzyme,catalytic,rule,
 Active site_Tele-phosphohistidine intermediate,Active site,Other enzyme,catalytic,rule,
@@ -235,57 +608,57 @@ Domain_TRUD,Domain,Other enzyme,catalytic,hand,
 Domain_UmuC,Domain,Other enzyme,catalytic,hand,
 Motif_'HIGH' region,Motif,Other enzyme,catalytic,hand,
 Motif_'KMSKS' region,Motif,Other enzyme,catalytic,hand,
-"Motif_Gly-cisPro motif, important for rejection of L-amino acids",Motif,Other enzyme,catalytic,hand,
 Motif_Nudix box,Motif,Other enzyme,catalytic,hand,
 Motif_PP-loop motif,Motif,Other enzyme,catalytic,hand,
-Region_CPSase,Region,Other enzyme,catalytic,inherited,
-Region_Catalytic,Region,Other enzyme,catalytic,hand,
 Disulfide bond,Disulfide bond,PTM/targeting,PTM,inherited,
+Glycosylation_C-linked (Man) tryptophan,Glycosylation,PTM/targeting,PTM,rule,
 Glycosylation_N-linked (GlcNAc...) (complex) asparagine,Glycosylation,PTM/targeting,PTM,rule,
+Glycosylation_N-linked (GlcNAc...) (high mannose) asparagine,Glycosylation,PTM/targeting,PTM,rule,
 Glycosylation_N-linked (GlcNAc...) asparagine,Glycosylation,PTM/targeting,PTM,inherited,
 Glycosylation_O-linked (Ara...) hydroxyproline,Glycosylation,PTM/targeting,PTM,rule,
+Glycosylation_O-linked (Fuc...) threonine,Glycosylation,PTM/targeting,PTM,rule,
+Glycosylation_O-linked (Gal...) hydroxylysine,Glycosylation,PTM/targeting,PTM,rule,
 Glycosylation_O-linked (GalNAc...) serine,Glycosylation,PTM/targeting,PTM,rule,
 Glycosylation_O-linked (GalNAc...) threonine,Glycosylation,PTM/targeting,PTM,rule,
-Glycosylation_O-linked (GlcNAc) serine,Glycosylation,PTM/targeting,PTM,rule,
+Glycosylation_O-linked (Glc...) serine,Glycosylation,PTM/targeting,PTM,rule,
 Glycosylation_O-linked (GlcNAc) threonine,Glycosylation,PTM/targeting,PTM,rule,
+Glycosylation_O-linked (Man) serine,Glycosylation,PTM/targeting,PTM,rule,
+Glycosylation_O-linked (Man) threonine,Glycosylation,PTM/targeting,PTM,rule,
+Glycosylation_O-linked (Man...) threonine,Glycosylation,PTM/targeting,PTM,rule,
 Glycosylation_O-linked (Xyl...) (chondroitin sulfate) serine,Glycosylation,PTM/targeting,PTM,rule,
 Glycosylation_O-linked (Xyl...) (glycosaminoglycan) serine,Glycosylation,PTM/targeting,PTM,rule,
 Glycosylation_any,Glycosylation,PTM/targeting,PTM,rule,
 Lipidation,Lipidation,PTM/targeting,PTM,rule,
-Modified residue_2-(S-cysteinyl)pyruvic acid O-phosphothioketal,Modified residue,PTM/targeting,PTM,rule,
-Modified residue_3'-chlorotyrosine,Modified residue,PTM/targeting,PTM,rule,
-Modified residue_3'-nitrotyrosine,Modified residue,PTM/targeting,PTM,rule,
+"Modified residue_2,3-didehydroalanine (Ser)",Modified residue,PTM/targeting,PTM,rule,
+Modified residue_3-hydroxyproline,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_3-methylthioaspartic acid,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_4-aspartylphosphate,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_4-carboxyglutamate,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_4-hydroxyproline,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_5-hydroxylysine,Modified residue,PTM/targeting,PTM,rule,
-Modified residue_ADP-ribosylarginine,Modified residue,PTM/targeting,PTM,rule,
+Modified residue_6'-bromotryptophan,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_ADP-ribosylserine,Modified residue,PTM/targeting,PTM,rule,
+Modified residue_Allysine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Arginine amide,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Asparagine amide,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Asymmetric dimethylarginine,Modified residue,PTM/targeting,PTM,rule,
-Modified residue_Citrulline,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Cysteine amide,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Cysteine methyl ester,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Cysteine sulfenic acid (-SOH),Modified residue,PTM/targeting,PTM,rule,
-Modified residue_Deamidated asparagine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Deamidated glutamine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Dimethylated arginine,Modified residue,PTM/targeting,PTM,rule,
+Modified residue_FMN phosphoryl threonine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Glycine amide,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Hydroxyproline,Modified residue,PTM/targeting,PTM,rule,
-Modified residue_Isoleucine amide,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Leucine amide,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Lysine amide,Modified residue,PTM/targeting,PTM,rule,
-Modified residue_Methionine (R)-sulfoxide,Modified residue,PTM/targeting,PTM,rule,
+Modified residue_Methionine amide,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Methionine sulfoxide,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_N-acetylalanine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_N-acetylglycine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_N-acetylmethionine,Modified residue,PTM/targeting,PTM,rule,
-Modified residue_N-acetylproline,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_N-acetylserine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_N-acetylthreonine,Modified residue,PTM/targeting,PTM,rule,
-Modified residue_N-acetylvaline,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_N5-methylglutamine,Modified residue,PTM/targeting,PTM,rule,
 "Modified residue_N6,N6,N6-trimethyllysine",Modified residue,PTM/targeting,PTM,rule,
 "Modified residue_N6,N6-dimethyllysine",Modified residue,PTM/targeting,PTM,rule,
@@ -306,21 +679,22 @@ Modified residue_N6-malonyllysine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_N6-methacryllysine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_N6-methylated lysine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_N6-methyllysine,Modified residue,PTM/targeting,PTM,rule,
-Modified residue_N6-succinyllysine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_O-(pantetheine 4'-phosphoryl)serine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Omega-N-methylarginine,Modified residue,PTM/targeting,PTM,rule,
+Modified residue_Pentaglycyl murein peptidoglycan amidated threonine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Phenylalanine amide,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Phosphohistidine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Phosphoserine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Phosphothreonine,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Phosphotyrosine,Modified residue,PTM/targeting,PTM,rule,
-Modified residue_Proline amide,Modified residue,PTM/targeting,PTM,rule,
+Modified residue_PolyADP-ribosyl glutamic acid,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Pyrrolidone carboxylic acid,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Pyruvic acid (Ser),Modified residue,PTM/targeting,PTM,rule,
-Modified residue_S-(dipyrrolylmethanemethyl)cysteine,Modified residue,PTM/targeting,PTM,rule,
-Modified residue_S-nitrosocysteine,Modified residue,PTM/targeting,PTM,rule,
+Modified residue_S-(2-succinyl)cysteine,Modified residue,PTM/targeting,PTM,rule,
+Modified residue_Serine amide,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Sulfotyrosine,Modified residue,PTM/targeting,PTM,rule,
-Modified residue_Symmetric dimethylarginine,Modified residue,PTM/targeting,PTM,rule,
+Modified residue_Tryptophan amide,Modified residue,PTM/targeting,PTM,rule,
+Modified residue_Tyrosine amide,Modified residue,PTM/targeting,PTM,rule,
 Modified residue_Valine amide,Modified residue,PTM/targeting,PTM,rule,
 Motif_Bipartite nuclear localization signal,Motif,PTM/targeting,targeting,hand,
 Motif_Microbody targeting signal,Motif,PTM/targeting,targeting,hand,
@@ -332,6 +706,7 @@ Signal peptide_Tat-type signal,Signal peptide,PTM/targeting,targeting,rule,
 Signal peptide_any,Signal peptide,PTM/targeting,targeting,rule,
 Transit peptide_Chloroplast,Transit peptide,PTM/targeting,targeting,rule,
 Transit peptide_Mitochondrion,Transit peptide,PTM/targeting,targeting,rule,
+Transit peptide_Thylakoid,Transit peptide,PTM/targeting,targeting,rule,
 Transit peptide_any,Transit peptide,PTM/targeting,targeting,inherited,
 Domain_MPN,Domain,Peptidase,catalytic,hand,
 Domain_Peptidase A1,Domain,Peptidase,catalytic,inherited,
@@ -345,7 +720,6 @@ Domain_Flavodoxin-like,Domain,Redox/cofactor enzyme,binding,hand,
 Domain_Lipoyl-binding,Domain,Redox/cofactor enzyme,binding,hand,
 Domain_Rieske,Domain,Redox/cofactor enzyme,binding,inherited,
 Domain_FAD-binding PCMH-type,Domain,Redox/cofactor enzyme,catalytic,hand,
-Domain_FMN hydroxy acid dehydrogenase,Domain,Redox/cofactor enzyme,catalytic,hand,
 Domain_Fe2OG dioxygenase,Domain,Redox/cofactor enzyme,catalytic,hand,
 Domain_Ferritin-like diiron,Domain,Redox/cofactor enzyme,catalytic,hand,"PRU00085: ferroxidase activity, EC 1.16.3.1"
 Domain_KARI C-terminal knotted,Domain,Redox/cofactor enzyme,catalytic,inherited,
@@ -356,7 +730,6 @@ Domain_Thioredoxin,Domain,Redox/cofactor enzyme,catalytic,inherited,
 Motif_Histidine box-1,Motif,Redox/cofactor enzyme,catalytic,hand,
 Motif_Histidine box-2,Motif,Redox/cofactor enzyme,catalytic,hand,
 Motif_Histidine box-3,Motif,Redox/cofactor enzyme,catalytic,hand,
-Region_Precorrin-2 dehydrogenase /sirohydrochlorin ferrochelatase,Region,Redox/cofactor enzyme,catalytic,inherited,
 Beta strand,Beta strand,Structural,structural,rule,
 Coiled coil,Coiled coil,Structural,structural,inherited,
 Domain_ABC transmembrane type-1,Domain,Structural,structural,hand,"PRU00441: 4 to 7 transmembrane segments, no catalytic or nucleotide annotation"
@@ -384,7 +757,6 @@ Region_Framework-1,Region,Structural,structural,hand,
 Region_Framework-2,Region,Structural,structural,hand,
 Region_Framework-3,Region,Structural,structural,hand,
 Region_Head,Region,Structural,structural,hand,
-Region_Head domain (RuvB-H),Region,Structural,structural,hand,
 Region_Hydrophobic,Region,Structural,structural,hand,
 Region_N-domain,Region,Structural,structural,inherited,
 Region_Tail,Region,Structural,structural,hand,
@@ -403,7 +775,6 @@ Domain_SET,Domain,Transferase,catalytic,hand,
 Domain_UBC core,Domain,Transferase,catalytic,inherited,
 Domain_YrdC-like,Domain,Transferase,catalytic,hand,
 Motif_HXXXXD motif,Motif,Transferase,catalytic,hand,
-Region_Cytidylyltransferase,Region,Transferase,catalytic,inherited,
 Region_N-acetyltransferase,Region,Transferase,catalytic,inherited,
 Region_Pyrophosphorylase,Region,Transferase,catalytic,inherited,
 Region_Uroporphyrinogen-III C-methyltransferase,Region,Transferase,catalytic,inherited,
