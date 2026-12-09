@@ -49,6 +49,8 @@ export interface Manifest {
     no_structure?: number;
     /** Written from stage 6b: the models downloaded from EBI rather than read from Foldcomp. */
     structures_from_ebi?: number;
+    /** Written from stage 6b: of those, the models that another provider than GDM deposited. */
+    structures_other_providers?: number;
     /** Written from stage 6b: why the proteins with no model have none. */
     no_structure_note?: string;
   };
@@ -112,7 +114,8 @@ export interface Concept {
   role: string; // catalytic | binding | structural | PTM | targeting | disorder
   f1: number; // test-set F1 per domain of the latent the validation set picked: the Best F1
   nf: number; // how many latents pair with it
-  bf?: number; // the latent the validation set picked: the Best latent
+  bf: number; // the latent the validation set picked: the Best latent. It need not pair
+  bv: number; // the Best latent's F1 per domain on the validation set
   // latent, F1 per domain, precision, recall per residue, recall per domain, pairing cut. The
   // cut is the share of the latent's maximum that the pairing search chose for this pair.
   feats?: [number, number, number, number, number, number][];

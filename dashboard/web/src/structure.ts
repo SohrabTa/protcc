@@ -23,6 +23,25 @@ export interface Backbone {
   resi: Int32Array;
   /** Three coordinates for each alpha carbon, in the same order. */
   xyz: Float32Array;
+  /** Set when another provider than GDM deposited the model in AlphaFold DB (stage 6b). */
+  source: ModelSource | null;
+}
+
+export interface ModelSource {
+  provider: string;
+  tool: string;
+  entry: string;
+}
+
+/** The `_protcc_source` category that stage 6b writes into a model of another provider. */
+function modelSource(cif: string): ModelSource | null {
+  const item = (key: string) =>
+    new RegExp(`^_protcc_source\\.${key} '([^']*)'$`, 'm').exec(cif)?.[1];
+  const provider = item('provider');
+  const tool = item('tool');
+  const entry = item('entry');
+  if (provider === undefined || tool === undefined || entry === undefined) return null;
+  return { provider, tool, entry };
 }
 
 /**
@@ -59,7 +78,7 @@ export async function loadBackbone(base: string, acc: string): Promise<Backbone 
     if (cif.trimStart().startsWith('<')) return null;
   }
   if (!cif.startsWith('data_')) throw new Error(`${url} is not an mmCIF file.`);
-  return { cif, ...alphaCarbons(cif) };
+  return { cif, ...alphaCarbons(cif), source: modelSource(cif) };
 }
 
 /**

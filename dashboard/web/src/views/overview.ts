@@ -117,7 +117,7 @@ export function renderOverview(d: Data, host: HTMLElement): void {
               c.f1.toFixed(3),
               String(c.nf),
               c.npr === undefined ? '—' : num(c.npr),
-              c.bf === undefined ? '—' : link(`/latent/${c.bf}`, `f/${c.bf}`, 'mono'),
+              link(`/latent/${c.bf}`, `f/${c.bf}`, 'mono'),
             ],
             [0],
             [c.c.replace('_', ' · ').toLowerCase(), c.f1, c.nf, c.npr, c.bf],

@@ -95,8 +95,13 @@ _atom_site.pdbx_PDB_model_num
 """
 
 
-def pdb_to_backbone_cif(acc, pdb):
-    """The backbone atoms of one AlphaFold PDB entry, as a minimal mmCIF."""
+def pdb_to_backbone_cif(acc, pdb, source=None):
+    """The backbone atoms of one AlphaFold PDB entry, as a minimal mmCIF.
+
+    `source` is (provider, tool, entry id) for a model that another provider deposited in
+    AlphaFold DB. It goes into a `_protcc_source` category, which the structure panel reads to
+    name the model's origin. Leave it None for the AlphaFold DB models of provider GDM.
+    """
     rows, n = [], 0
     for line in pdb.split("\n"):
         if not line.startswith("ATOM"):
@@ -112,7 +117,14 @@ def pdb_to_backbone_cif(acc, pdb):
             f"1.00 {float(line[60:66] or 0):.2f} 1")
     if not rows:
         return None, 0
-    body = CIF_HEADER.format(acc=acc) + "\n".join(rows) + "\n#\n"
+    head = CIF_HEADER.format(acc=acc)
+    if source is not None:
+        provider, tool, entry = (v.replace("'", "") for v in source)
+        head = head.replace(
+            "#\nloop_",
+            f"#\n_protcc_source.provider '{provider}'\n_protcc_source.tool '{tool}'\n"
+            f"_protcc_source.entry '{entry}'\n#\nloop_", 1)
+    body = head + "\n".join(rows) + "\n#\n"
     return body, n
 
 

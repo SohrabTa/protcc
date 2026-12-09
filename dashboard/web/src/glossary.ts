@@ -618,13 +618,19 @@ export function renderGlossary(d: Data, host: HTMLElement, slug?: string): void 
       `${xc.avg_best_test_f1[2].toFixed(3)}]`,
   );
   const fromEbi = man.counts.structures_from_ebi ?? 0;
+  const others = man.counts.structures_other_providers ?? 0;
   const missing = man.counts.no_structure ?? 0;
   const note = man.counts.no_structure_note;
   const source =
     fromEbi && d.nStructures
       ? `A Foldcomp snapshot of AlphaFold model version 3 holds ${num(d.nStructures - fromEbi)} ` +
-        `of them. The other ${num(fromEbi)} entered Swiss-Prot after that snapshot, so this ` +
-        'tree carries the model AlphaFold serves for them today, one download each from EBI. '
+        `of them. The other ${num(fromEbi)} are not in that snapshot, so this ` +
+        'tree carries the model AlphaFold DB serves for them today, one download each from EBI. ' +
+        (others
+          ? `${num(others)} of these are not AlphaFold DB's own predictions: other providers ` +
+            'made them, with ColabFold or the AlphaFold2 pipeline, and deposited them there. ' +
+            'The model panel names the provider. '
+          : '')
       : '';
   put(
     'Structures',

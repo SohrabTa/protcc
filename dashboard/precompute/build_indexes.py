@@ -50,6 +50,7 @@ Reads
 <stage3>/{depth_norms.npy, depth_cos.npy, depth_summary.csv}
 <stage5>/{concept_offsets.npy, concept_protein.npy, concepts.txt}   optional
 <pairings>/heldout_{top,all_top}_pairings.csv from the 30 % identity cluster split
+<valid-scores> concept_f1_scores.csv of the validation half, for the Best latent's validation F1
 <concept-rule> per_concept.tsv with counts for each half and the per_half_rule flag
 <bootstrap> crosscoder and baseline 95 % intervals for the cluster split and per-half rule
 <neuron-bootstrap> neuron 95 % intervals for the same split and rule
@@ -66,7 +67,7 @@ Writes
 Repro
 -----
 uv run python build_indexes.py --stage0 … --stage1 … --stage3 … --pairings … \
-  --concept-rule … --bootstrap … --neuron-bootstrap … \
+  --valid-scores … --concept-rule … --bootstrap … --neuron-bootstrap … \
   --training-config … --training-corpus … --out …
 Deterministic, no randomness, no seed.
 """
@@ -194,6 +195,8 @@ def main():
     ap.add_argument("--stage6", type=Path, default=None,
                     help="the structure directory, read only for its missing.txt count")
     ap.add_argument("--pairings", type=Path, required=True, help="the cluster-split pairing directory")
+    ap.add_argument("--valid-scores", type=Path, required=True,
+                    help="concept_f1_scores.csv of the validation half of the cluster split")
     ap.add_argument("--concept-rule", type=Path, required=True,
                     help="per_concept.tsv with counts and the per_half_rule flag")
     ap.add_argument("--bootstrap", type=Path, required=True,
@@ -232,6 +235,17 @@ def main():
     ].astype(str))
     best = best[best.concept.astype(str).isin(rule_set)]
     allp = allp[allp.concept.astype(str).isin(rule_set)]
+    # The validation F1 of each Best latent. InterPLM's held-out rule (report_metrics.py,
+    # find_top_heldout_feat_per_concept) lets the validation half pick only the latent, and each
+    # half then takes its own best cut. So the score is the latent's best over all cuts. The
+    # concept page uses it to say why a Best latent with a test F1 above 0.5 does not pair.
+    valid = (pd.read_csv(a.valid_scores, usecols=["concept", "feature", "f1_per_domain"])
+             .groupby(["concept", "feature"], as_index=False).f1_per_domain.max()
+             .rename(columns={"f1_per_domain": "valid_f1_per_domain"}))
+    best = best.merge(valid, on=["concept", "feature"], how="left", validate="one_to_one")
+    if best.valid_f1_per_domain.isna().any():
+        names = best.loc[best.valid_f1_per_domain.isna(), "concept"].tolist()
+        raise SystemExit(f"{a.valid_scores} has no row for the Best latent of {names}")
 
     offsets = np.load(a.stage1 / "rank_offsets.npy")
     r_prot = np.load(a.stage1 / "rank_protein.npy")
@@ -329,14 +343,13 @@ def main():
                "fam": (cat.family if cat is not None else ""),
                "role": (cat.role if cat is not None else ""),
                "f1": round(float(r.f1_per_domain), 4),
-               "nf": int(len(g)) if g is not None else 0}
+               "nf": int(len(g)) if g is not None else 0,
+               # The latent the validation half chose, as in the paper, and its validation F1.
+               # Best F1 is its test F1, so the two always belong together. The Best latent
+               # need not pair: on the cluster split it does not for 8 identified concepts.
+               "bf": int(r.feature),
+               "bv": round(float(r.valid_f1_per_domain), 4)}
         if g is not None and len(g):
-            # The latent the validation half chose, as in the paper: Best F1 is its score on the
-            # held-out half, so the two always belong together. It is one of the paired latents
-            # for every concept that has any. On the score-{3,4,5} set, the highest held-out F1
-            # picked another latent for 27 of the 187 identified concepts.
-            chosen = int(r.feature)
-            row["bf"] = chosen if chosen in set(g.feature.astype(int)) else int(g.feature.iloc[0])
             # latent, F1 per domain, precision, recall per residue, recall per domain, cut. The
             # recall per domain makes the gap between the two recalls readable on the site: the
             # median pairing recalls 98% of the regions and 3% of their residues. The cut is the
@@ -422,6 +435,14 @@ def main():
                     "stage5": str(a.stage5) if a.stage5 else None,
                     "stage6": str(a.stage6) if a.stage6 else None},
     }
+    # Stage 6b runs after this stage and adds these counts. Keep them when stage 4 runs again,
+    # because stage 6b also rewrote missing.txt, so they agree with the counts above.
+    old_manifest = a.out / "manifest.json"
+    if old_manifest.exists():
+        old_counts = json.loads(old_manifest.read_text()).get("counts", {})
+        for key in ("structures_from_ebi", "structures_other_providers", "no_structure_note"):
+            if key in old_counts:
+                manifest["counts"][key] = old_counts[key]
     add_comparison(manifest, a.bootstrap, a.neuron_bootstrap)
     if a.training_config and a.training_corpus:
         add_training(manifest, a.training_config, a.training_corpus)

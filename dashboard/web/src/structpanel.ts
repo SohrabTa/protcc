@@ -59,13 +59,11 @@ export async function drawStructure(
     return null;
   }
   if (!bb) {
-    // Every protein in this evaluation set carries an AlphaFoldDB cross-reference, so a model
-    // exists. This tree is extracted from a Foldcomp database that does not hold all of them.
+    // Stage 6b writes the measured reason into the manifest note.
     const missing = d.manifest.counts.no_structure;
     const why =
       d.manifest.counts.no_structure_note ||
-      'AlphaFold has a model for every one of them. The Foldcomp database the models were ' +
-        'extracted from does not.';
+      'The Foldcomp database the models were extracted from does not hold them.';
     note.textContent =
       `This data tree holds no model for ${acc}. ` +
       (missing
@@ -77,7 +75,10 @@ export async function drawStructure(
   }
 
   const help = howto(
-    'The model is the AlphaFold prediction for this protein. ' +
+    (bb.source
+      ? `The model is the prediction that provider ${bb.source.provider} made with ` +
+        `${bb.source.tool} and deposited in AlphaFold DB (entry ${bb.source.entry}). `
+      : 'The model is the AlphaFold prediction for this protein. ') +
       `The color is how hard ${opts.coloredBy} fires on each residue, on the same scale as ` +
       'the strips and the letters. ' +
       (opts.why ? `${opts.why} ` : '') +

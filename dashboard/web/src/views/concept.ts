@@ -52,6 +52,7 @@ export async function renderConcept(d: Data, name: string, host: HTMLElement): P
   );
 
   const feats = c.feats ?? [];
+  p.append(bestLatentLine(c, feats.some(([id]) => id === c.bf)));
   if (feats.length) {
     p.append(
       howto(
@@ -395,4 +396,22 @@ async function drawEvidence(
     letters: true,
   });
   loc.onHover((i) => structure?.highlight(i === null ? null : i + 1));
+}
+
+/**
+ * Which latent the Best F1 belongs to. The validation set picks the Best latent, so it can have a
+ * Best F1 above 0.5 and still not pair, and the table then does not list it.
+ */
+function bestLatentLine(c: Concept, paired: boolean): HTMLElement {
+  const line = el('p', 'small');
+  const id = `f/${c.bf}`;
+  line.append('The Best F1 belongs to ', link(`/latent/${c.bf}`, id, 'mono'), ', the latent that ');
+  line.append(
+    paired
+      ? `the validation set picked (F1 per domain ${c.bv.toFixed(3)} there).`
+      : `the validation set picked. It has F1 per domain ${c.bv.toFixed(3)} on the validation ` +
+          `set and ${c.f1.toFixed(3)} on the test set. A latent pairs only when the two are ` +
+          `more than 0.5, so ${id} does not pair with this concept.`,
+  );
+  return line;
 }
