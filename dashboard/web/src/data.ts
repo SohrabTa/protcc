@@ -6,7 +6,7 @@
  *
  * Fetch discipline: the five index files load once at start and stay in memory, and the
  * per-latent and per-protein files are fetched on demand and cached. That split exists because
- * the ranked protein list runs to 207,463 rows for the most common latent.
+ * the ranked protein list of the most common latent can hold every protein of the set.
  */
 
 const MAGIC = {

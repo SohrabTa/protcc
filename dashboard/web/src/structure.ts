@@ -8,9 +8,9 @@
  * asked to judge, because a rotating protein is persuasive whether or not the residues are
  * really close.
  *
- * The models are stage 6's output: AlphaFold backbones as gzipped mmCIF, one file per protein,
- * about 19 kB each. 5357 of the 207,463 proteins have no AlphaFold model, and that case has to
- * be shown rather than hidden.
+ * The models are AlphaFold backbones as gzipped mmCIF, one file per protein: stage 6 reads them
+ * from Foldcomp, and stage 6b downloads the rest from AlphaFold DB. Some proteins have no model.
+ * The manifest counts them and gives the reason, and the panel shows that case rather than hide it.
  */
 
 import type { GLViewer } from '3dmol/build/3Dmol.es6-min.js';

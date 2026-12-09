@@ -155,8 +155,8 @@ Stage 4 is the last thing that touches a number. Everything after it only render
 | `tracks/<XX>/<acc>.bin` | per view | every latent that fires on one protein (stage 2) |
 
 The "once" column comes to a few megabytes, so the site holds it in memory. Only the per-latent
-and per-protein files are fetched on demand, because the ranked protein list runs to 207,463 rows
-for the most common latent.
+and per-protein files are fetched on demand, because the ranked protein list of the most common
+latent can hold every protein of the set.
 
 A tree built from a subset of shards carries `"partial": true` in its manifest and must not be
 published.
